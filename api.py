@@ -3,7 +3,7 @@ import urllib.request
 import urllib.error
 
 BASE_URL = "https://api.xingchiapi.com/v1"
-API_KEY = "sk-e5bfb12ca6f5658fd0c8cb85f5bba05934b350202a73f729149db02b696c7930"
+API_KEY = "####"
 MODEL = "gpt-6.1-sol"  # 改成你实际要用的模型名
 
 def test_responses():
